@@ -7,43 +7,52 @@
 </p>
 
 <p align="center">
-  <a href="https://dahamisathsarani.github.io/Dahami_Sathsarani/"><img src="https://img.shields.io/badge/Portfolio-10B981?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/dahami-sathsarani-721587259/"><img src="https://img.shields.io/badge/LinkedIn-0E7490?style=for-the-badge" alt="LinkedIn"></a> <a href="mailto:dahamisathsarani99@gmail.com"><img src="https://img.shields.io/badge/Email-0F766E?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a> <a href="https://www.hackerrank.com/dahamisathsaran1"><img src="https://img.shields.io/badge/HackerRank-047857?style=for-the-badge&amp;logo=hackerrank&amp;logoColor=white" alt="HackerRank"></a>
+  <a href="https://dahamisathsarani.github.io/Dahami_Sathsarani/"><img src="https://img.shields.io/badge/Portfolio-10B981?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/dahami-sathsarani-721587259/"><img src="https://img.shields.io/badge/LinkedIn-0E7490?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:dahamisathsarani99@gmail.com"><img src="https://img.shields.io/badge/Email-0F766E?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
+  <a href="https://www.hackerrank.com/dahamisathsaran1"><img src="https://img.shields.io/badge/HackerRank-047857?style=for-the-badge&amp;logo=hackerrank&amp;logoColor=white" alt="HackerRank"></a>
 </p>
 
 ## About me
 
 I'm an **Associate Software Engineer at Laugfs Gas PLC**, with over 2 years of experience building enterprise web applications.
 
-- **At work:** I build sales force automation features and REST APIs with Laravel, Vue.js and SQL Server, and helped start a cost control system in Next.js.
-- **Research:** [Feel Alert](https://github.com/DahamiSathsarani/Feel-Alert), my final-year project, recognises everyday sounds and turns them into vibrations on a bracelet for deaf and hard-of-hearing people.
-- **Education:** BSc (Hons) in Computer Science, University of Sri Jayewardenepura.
-- **Interests:** web and mobile development, machine learning and IoT.
+- 💼 **At work:** I build sales force automation features and REST APIs with Laravel, Vue.js and SQL Server, and helped start a cost control system in Next.js.
+- 🔬 **Research:** [Feel Alert](https://github.com/DahamiSathsarani/Feel-Alert), my final-year project, recognises everyday sounds and turns them into vibrations on a bracelet for deaf and hard-of-hearing people.
+- 🎓 **Education:** BSc (Hons) in Computer Science, University of Sri Jayewardenepura.
+- 🌱 **Interests:** web and mobile development, machine learning and IoT.
+
+<img src="assets/divider.svg" alt="" width="100%">
 
 ## Tech stack
 
-| Area | Tools |
-|---|---|
-| **Languages** | <img src="https://skillicons.dev/icons?i=php,js,ts,java,py,dart,go,c&amp;theme=dark" alt="php, js, ts, java, py, dart, go, c"> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=laravel,nodejs,express,nestjs,flask,dotnet&amp;theme=dark" alt="laravel, nodejs, express, nestjs, flask, dotnet"> |
-| **Frontend and mobile** | <img src="https://skillicons.dev/icons?i=react,vue,nextjs,tailwind,bootstrap,flutter&amp;theme=dark" alt="react, vue, nextjs, tailwind, bootstrap, flutter"> |
-| **Databases** | <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&amp;theme=dark" alt="mysql, postgres, mongodb"> <img src="https://img.shields.io/badge/SQL%20Server-0F766E?style=for-the-badge" alt="SQL Server"> |
-| **Research** | <img src="https://skillicons.dev/icons?i=tensorflow,arduino,androidstudio&amp;theme=dark" alt="tensorflow, arduino, androidstudio"> |
-| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,docker,postman,figma&amp;theme=dark" alt="git, github, docker, postman, figma"> |
+<table>
+<tr><td><b>Languages</b></td><td><img src="https://skillicons.dev/icons?i=php,js,ts,java,py,dart,go,c&amp;theme=dark" alt="PHP, JavaScript, TypeScript, Java, Python, Dart, Go, C"></td></tr>
+<tr><td><b>Backend</b></td><td><img src="https://skillicons.dev/icons?i=laravel,nodejs,express,nestjs,dotnet&amp;theme=dark" alt="Laravel, Node.js, Express, NestJS, .NET"></td></tr>
+<tr><td><b>Frontend and mobile</b></td><td><img src="https://skillicons.dev/icons?i=react,vue,nextjs,tailwind,bootstrap,flutter&amp;theme=dark" alt="React, Vue.js, Next.js, Tailwind CSS, Bootstrap, Flutter"></td></tr>
+<tr><td><b>Databases</b></td><td><img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&amp;theme=dark" alt="MySQL, PostgreSQL, MongoDB"> <img src="https://img.shields.io/badge/SQL%20Server-0F766E?style=for-the-badge" alt="SQL Server"></td></tr>
+<tr><td><b>Research</b></td><td><img src="https://skillicons.dev/icons?i=tensorflow,arduino,androidstudio&amp;theme=dark" alt="TensorFlow, Arduino, Android Studio"></td></tr>
+<tr><td><b>Tools</b></td><td><img src="https://skillicons.dev/icons?i=git,github,docker,postman,figma&amp;theme=dark" alt="Git, GitHub, Docker, Postman, Figma"></td></tr>
+</table>
+
+<img src="assets/divider.svg" alt="" width="100%">
 
 ## Featured projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/DahamiSathsarani/Feel-Alert"><img src="assets/projects/feel-alert.jpg" alt="Feel Alert app screens and bracelet" width="100%"></a>
 
 ### [Feel Alert](https://github.com/DahamiSathsarani/Feel-Alert)
 
-An Android app that recognises everyday sounds and sends Morse-code vibrations to an ESP32 bracelet.
+An Android app that recognises everyday sounds on the phone and sends Morse-code vibrations to an ESP32 bracelet.
 
-`Java` `TensorFlow Lite` `Flask` `ESP32`
+`Java` `TensorFlow Lite` `Bluetooth` `ESP32`
 
 </td>
 <td width="50%" valign="top">
+<a href="https://dahamisathsarani.github.io/Dahami_Sathsarani/"><img src="assets/projects/portfolio.jpg" alt="Portfolio website home section" width="100%"></a>
 
 ### [Portfolio website](https://github.com/DahamiSathsarani/Dahami_Sathsarani)
 
@@ -55,15 +64,17 @@ My personal site, with five colour themes and no frameworks. **[Visit the live s
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/DahamiSathsarani/Product-Management-App"><img src="assets/projects/product-management.jpg" alt="Product Management App screens" width="100%"></a>
 
 ### [Product Management App](https://github.com/DahamiSathsarani/Product-Management-App)
 
-A mobile app for managing products and categories that keeps working offline.
+A mobile app for managing products and categories, with saved lists you can view offline.
 
 `Flutter` `Hive` `Laravel` `REST API`
 
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/DahamiSathsarani/Support-Ticket-System"><img src="assets/projects/support-tickets.jpg" alt="Support Ticket System ticket list" width="100%"></a>
 
 ### [Support Ticket System](https://github.com/DahamiSathsarani/Support-Ticket-System)
 
@@ -75,6 +86,7 @@ Support tickets with separate roles for users, agents and admins.
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://globalbridgelabs.com"><img src="assets/projects/gbl-website.jpg" alt="Global Bridge Labs website home page" width="100%"></a>
 
 ### [Global Bridge Labs website](https://github.com/DahamiSathsarani/GBL-Website-Revamp)
 
@@ -84,6 +96,7 @@ A company website, built with a team. **[Visit the live site](https://globalbrid
 
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/DahamiSathsarani/Wallet_App"><img src="assets/projects/wallet.jpg" alt="Wallet App dashboard" width="100%"></a>
 
 ### [Wallet App](https://github.com/DahamiSathsarani/Wallet_App)
 
@@ -95,6 +108,8 @@ A digital wallet demo with top-ups, transfers and bill payments.
 </tr>
 </table>
 
+<img src="assets/divider.svg" alt="" width="100%">
+
 ## GitHub activity
 
 <p align="center">
@@ -103,9 +118,15 @@ A digital wallet demo with top-ups, transfers and bill payments.
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=DahamiSathsarani&amp;background=050F2C&amp;border=050F2C&amp;ring=10B981&amp;fire=2DDE98&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;currStreakLabel=2DDE98&amp;sideLabels=2DDE98&amp;dates=94A3B8&amp;stroke=1E293B" alt="GitHub contribution streak">
+  <img src="https://streak-stats.demolab.com?user=DahamiSathsarani&amp;background=050F2C&amp;border=050F2C&amp;ring=10B981&amp;fire=FDA4AF&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;currStreakLabel=2DDE98&amp;sideLabels=2DDE98&amp;dates=94A3B8&amp;stroke=1E293B" alt="GitHub contribution streak">
 </p>
+
+<img src="assets/divider.svg" alt="" width="100%">
 
 <p align="center">
   <b>Have a project in mind?</b> <a href="mailto:dahamisathsarani99@gmail.com">Send me an email</a> or see more on <a href="https://dahamisathsarani.github.io/Dahami_Sathsarani/">my portfolio</a>.
+</p>
+
+<p align="center">
+  <img src="assets/footer.svg" alt="Thanks for stopping by" width="100%">
 </p>
