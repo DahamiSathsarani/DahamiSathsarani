@@ -113,7 +113,7 @@ A digital wallet demo with top-ups, transfers and bill payments.
 ## GitHub activity
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=DahamiSathsarani&amp;show_icons=true&amp;hide_rank=true&amp;include_all_commits=true&amp;hide=stars,issues,contribs&amp;show=prs_merged,reviews&amp;icon_color=F472B6&amp;bg_color=1A0B12&amp;title_color=FB7185&amp;text_color=FCE7F3&amp;border_color=4C1D2B" alt="GitHub stats" height="180">
+  <img src="https://github-stats-extended.vercel.app/api?username=DahamiSathsarani&amp;show_icons=true&amp;hide_rank=true&amp;include_all_commits=true&amp;hide=stars,issues,contribs&amp;show=prs_merged&amp;icon_color=F472B6&amp;bg_color=1A0B12&amp;title_color=FB7185&amp;text_color=FCE7F3&amp;border_color=4C1D2B" alt="GitHub stats" height="180">
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=DahamiSathsarani&amp;layout=compact&amp;langs_count=8&amp;hide=jupyter%20notebook&amp;bg_color=1A0B12&amp;title_color=FB7185&amp;text_color=FCE7F3&amp;border_color=4C1D2B" alt="Top languages" height="180">
 </p>
 
