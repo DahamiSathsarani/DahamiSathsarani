@@ -110,6 +110,47 @@ A digital wallet demo with top-ups, transfers and bill payments.
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg"><img src="assets/divider-dark.svg" alt="" width="100%"></picture>
 
+## Collaborative and live projects
+
+Led by [Pulasthi Tharaka](https://github.com/PulasthiTharaka), with me as a collaborator.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/PulasthiTharaka/Budget-Management-System"><img src="assets/projects/tripfund-pro.jpg" alt="TripFund Pro sample budget report" width="100%"></a>
+
+### [TripFund Pro](https://github.com/PulasthiTharaka/Budget-Management-System)
+
+Shared budgets for trips and events, with fair expense splitting and PDF and Excel reports.
+
+`.NET 10` `Blazor` `SQL Server`
+
+</td>
+<td width="33%" valign="top">
+<a href="https://florabloom-e7e78.web.app/"><img src="assets/projects/flora-bloom.jpg" alt="Flora Bloom storefront home page" width="100%"></a>
+
+### [Flora Bloom](https://florabloom-e7e78.web.app/)
+
+An online store for a family plant and handmade craft business. **[Visit the live site](https://florabloom-e7e78.web.app/)**
+
+`React` `Vite` `Firebase`
+
+</td>
+<td width="33%" valign="top">
+<a href="https://aranaproducts-7485c.web.app/"><img src="assets/projects/arana-products.jpg" alt="Arana Products storefront home page" width="100%"></a>
+
+### [Arana Products](https://aranaproducts-7485c.web.app/)
+
+An online store for Ceylon cinnamon and spices from Matara. **[Visit the live site](https://aranaproducts-7485c.web.app/)**
+
+`React` `Firebase` `Cloudinary`
+
+</td>
+</tr>
+</table>
+
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg"><img src="assets/divider-dark.svg" alt="" width="100%"></picture>
+
 ## GitHub activity
 
 <p align="center">
