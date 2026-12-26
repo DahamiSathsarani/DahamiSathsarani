@@ -15,7 +15,7 @@
 
 ## About me
 
-I'm an **Associate Software Engineer at Laugfs Holdings**, with over 2 years of experience building enterprise web applications.
+I'm an **Associate Software Engineer at Laugfs Holdings**, building enterprise web applications since September 2024.
 
 - 💼 **At work:** I build sales force automation features and REST APIs with Laravel, Vue.js and SQL Server, and helped start a cost control system in Next.js.
 - 🔬 **Research:** [Feel Alert](https://github.com/DahamiSathsarani/Feel-Alert), my final-year project, recognises everyday sounds and turns them into vibrations on a bracelet for deaf and hard-of-hearing people.
