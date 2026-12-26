@@ -3,19 +3,19 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;pause=1200&amp;color=10B981&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=44&amp;lines=Building%20enterprise%20web%20apps%20with%20Laravel%20and%20Vue.js;React%2C%20Next.js%20and%20Flutter%20on%20the%20front%20end;Research%3A%20sound%20alerts%20for%20deaf%20people;Based%20in%20Sri%20Lanka" alt="Building enterprise web apps with Laravel and Vue.js; React, Next.js and Flutter; sound alert research; based in Sri Lanka">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;pause=1200&amp;color=FB7185&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=44&amp;lines=Building%20enterprise%20web%20apps%20with%20Laravel%20and%20Vue.js;React%2C%20Next.js%20and%20Flutter%20on%20the%20front%20end;Research%3A%20sound%20alerts%20for%20deaf%20people;Based%20in%20Sri%20Lanka" alt="Building enterprise web apps with Laravel and Vue.js; React, Next.js and Flutter; sound alert research; based in Sri Lanka">
 </p>
 
 <p align="center">
-  <a href="https://dahamisathsarani.github.io/Dahami_Sathsarani/"><img src="https://img.shields.io/badge/Portfolio-10B981?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/dahami-sathsarani-721587259/"><img src="https://img.shields.io/badge/LinkedIn-0E7490?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:dahamisathsarani99@gmail.com"><img src="https://img.shields.io/badge/Email-0F766E?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
-  <a href="https://www.hackerrank.com/dahamisathsaran1"><img src="https://img.shields.io/badge/HackerRank-047857?style=for-the-badge&amp;logo=hackerrank&amp;logoColor=white" alt="HackerRank"></a>
+  <a href="https://dahamisathsarani.github.io/Dahami_Sathsarani/"><img src="https://img.shields.io/badge/Portfolio-9F1239?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/dahami-sathsarani-721587259/"><img src="https://img.shields.io/badge/LinkedIn-BE123C?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:dahamisathsarani99@gmail.com"><img src="https://img.shields.io/badge/Email-DB2777?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
+  <a href="https://www.hackerrank.com/dahamisathsaran1"><img src="https://img.shields.io/badge/HackerRank-831843?style=for-the-badge&amp;logo=hackerrank&amp;logoColor=white" alt="HackerRank"></a>
 </p>
 
 ## About me
 
-I'm an **Associate Software Engineer at Laugfs Gas PLC**, with over 2 years of experience building enterprise web applications.
+I'm an **Associate Software Engineer at Laugfs Holdings**, with over 2 years of experience building enterprise web applications.
 
 - 💼 **At work:** I build sales force automation features and REST APIs with Laravel, Vue.js and SQL Server, and helped start a cost control system in Next.js.
 - 🔬 **Research:** [Feel Alert](https://github.com/DahamiSathsarani/Feel-Alert), my final-year project, recognises everyday sounds and turns them into vibrations on a bracelet for deaf and hard-of-hearing people.
@@ -30,7 +30,7 @@ I'm an **Associate Software Engineer at Laugfs Gas PLC**, with over 2 years of e
 <tr><td><b>Languages</b></td><td><img src="https://skillicons.dev/icons?i=php,js,ts,java,py,dart,go,c&amp;theme=dark" alt="PHP, JavaScript, TypeScript, Java, Python, Dart, Go, C"></td></tr>
 <tr><td><b>Backend</b></td><td><img src="https://skillicons.dev/icons?i=laravel,nodejs,express,nestjs,dotnet&amp;theme=dark" alt="Laravel, Node.js, Express, NestJS, .NET"></td></tr>
 <tr><td><b>Frontend and mobile</b></td><td><img src="https://skillicons.dev/icons?i=react,vue,nextjs,tailwind,bootstrap,flutter&amp;theme=dark" alt="React, Vue.js, Next.js, Tailwind CSS, Bootstrap, Flutter"></td></tr>
-<tr><td><b>Databases</b></td><td><img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&amp;theme=dark" alt="MySQL, PostgreSQL, MongoDB"> <img src="https://img.shields.io/badge/SQL%20Server-0F766E?style=for-the-badge" alt="SQL Server"></td></tr>
+<tr><td><b>Databases</b></td><td><img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&amp;theme=dark" alt="MySQL, PostgreSQL, MongoDB"> <img src="https://img.shields.io/badge/SQL%20Server-9F1239?style=for-the-badge" alt="SQL Server"></td></tr>
 <tr><td><b>Research</b></td><td><img src="https://skillicons.dev/icons?i=tensorflow,arduino,androidstudio&amp;theme=dark" alt="TensorFlow, Arduino, Android Studio"></td></tr>
 <tr><td><b>Tools</b></td><td><img src="https://skillicons.dev/icons?i=git,github,docker,postman,figma&amp;theme=dark" alt="Git, GitHub, Docker, Postman, Figma"></td></tr>
 </table>
@@ -113,12 +113,12 @@ A digital wallet demo with top-ups, transfers and bill payments.
 ## GitHub activity
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DahamiSathsarani&amp;theme=algolia" alt="GitHub stats" height="180">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DahamiSathsarani&amp;theme=algolia" alt="Top languages by repository" height="180">
+  <img src="https://github-stats-extended.vercel.app/api?username=DahamiSathsarani&amp;show_icons=true&amp;hide_rank=true&amp;include_all_commits=true&amp;hide=stars,issues,contribs&amp;show=prs_merged,reviews&amp;icon_color=F472B6&amp;bg_color=1A0B12&amp;title_color=FB7185&amp;text_color=FCE7F3&amp;border_color=4C1D2B" alt="GitHub stats" height="180">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=DahamiSathsarani&amp;layout=compact&amp;langs_count=8&amp;hide=jupyter%20notebook&amp;bg_color=1A0B12&amp;title_color=FB7185&amp;text_color=FCE7F3&amp;border_color=4C1D2B" alt="Top languages" height="180">
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=DahamiSathsarani&amp;background=050F2C&amp;border=050F2C&amp;ring=10B981&amp;fire=FDA4AF&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;currStreakLabel=2DDE98&amp;sideLabels=2DDE98&amp;dates=94A3B8&amp;stroke=1E293B" alt="GitHub contribution streak">
+  <img src="https://streak-stats.demolab.com?user=DahamiSathsarani&amp;background=1A0B12&amp;border=4C1D2B&amp;ring=E11D48&amp;fire=F472B6&amp;currStreakNum=FCE7F3&amp;sideNums=FCE7F3&amp;currStreakLabel=FB7185&amp;sideLabels=FB7185&amp;dates=D8A7B5&amp;stroke=4C1D2B" alt="GitHub contribution streak">
 </p>
 
 <img src="assets/divider.svg" alt="" width="100%">

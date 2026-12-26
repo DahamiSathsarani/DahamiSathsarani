@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" role="presentation">
-  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1120"/><stop offset="1" stop-color="#06231F"/></linearGradient><clipPath id="r"><rect width="1200" height="120" rx="20"/></clipPath></defs>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1A0B12"/><stop offset="1" stop-color="#4A0E22"/></linearGradient><clipPath id="r"><rect width="1200" height="120" rx="20"/></clipPath></defs>
   <style>text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}.w1{animation:w 12s linear infinite}.w2{animation:w 20s linear infinite reverse}.w3{animation:w 28s linear infinite}@keyframes w{to{transform:translateX(-1200px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
   <g clip-path="url(#r)"><rect width="1200" height="120" fill="url(#bg)"/>
     <path class="w3" fill="none" stroke="#FDA4AF" stroke-opacity=".35" stroke-width="1.5" d="M0 72c200-26 400 26 600 0s400-26 600 0 400 26 600 0 400-26 600 0"/>
-    <path class="w2" fill="#10B981" fill-opacity=".10" d="M0 80c200-32 400 32 600 0s400-32 600 0 400 32 600 0 400-32 600 0v60H0z"/>
-    <path class="w1" fill="#10B981" fill-opacity=".20" d="M0 96c150-22 450 22 600 0s450-22 600 0 450 22 600 0 450-22 600 0v40H0z"/>
-    <text x="600" y="50" text-anchor="middle" font-size="21" fill="#E5E7EB">Thanks for stopping by</text></g>
+    <path class="w2" fill="#E11D48" fill-opacity=".10" d="M0 80c200-32 400 32 600 0s400-32 600 0 400 32 600 0 400-32 600 0v60H0z"/>
+    <path class="w1" fill="#E11D48" fill-opacity=".20" d="M0 96c150-22 450 22 600 0s450-22 600 0 450 22 600 0 450-22 600 0v40H0z"/>
+    <text x="600" y="50" text-anchor="middle" font-size="21" fill="#FCE7F3">Thanks for stopping by</text></g>
 </svg>
