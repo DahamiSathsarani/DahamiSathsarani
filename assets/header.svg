@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Dahami Sathsarani, Associate Software Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1120"/><stop offset="1" stop-color="#06231F"/></linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F9FAFB"/><stop offset="1" stop-color="#6EE7B7"/></linearGradient>
+    <radialGradient id="g1"><stop offset="0" stop-color="#10B981" stop-opacity=".55"/><stop offset="1" stop-color="#10B981" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2"><stop offset="0" stop-color="#38BDF8" stop-opacity=".32"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern>
+    <clipPath id="r"><rect width="1200" height="300" rx="20"/></clipPath>
+  </defs>
+  <style>
+    text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+    .a{animation:a 14s ease-in-out infinite alternate}.b{animation:b 18s ease-in-out infinite alternate}
+    .w1{animation:w 12s linear infinite}.w2{animation:w 20s linear infinite reverse}
+    .t1{animation:u .9s ease-out both}.t2{animation:u .9s .25s ease-out both}.ln{transform-origin:600px 0;animation:l 1s .5s ease-out both}
+    @keyframes a{to{transform:translate(120px,40px)}}@keyframes b{to{transform:translate(-140px,-30px)}}
+    @keyframes w{to{transform:translateX(-1200px)}}
+    @keyframes u{from{opacity:0;transform:translateY(16px)}}@keyframes l{from{transform:scaleX(0)}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <g clip-path="url(#r)">
+    <rect width="1200" height="300" fill="url(#bg)"/><rect width="1200" height="300" fill="url(#grid)"/>
+    <circle class="a" cx="230" cy="70" r="240" fill="url(#g1)"/><circle class="b" cx="980" cy="210" r="260" fill="url(#g2)"/>
+    <path class="w2" fill="#10B981" fill-opacity=".10" d="M0 250c200-40 400 40 600 0s400-40 600 0 400 40 600 0 400-40 600 0v60H0z"/>
+    <path class="w1" fill="#10B981" fill-opacity=".20" d="M0 270c150-28 450 28 600 0s450-28 600 0 450 28 600 0 450-28 600 0v40H0z"/>
+    <text class="t1" x="600" y="142" text-anchor="middle" font-size="64" font-weight="700" fill="url(#name)">Dahami Sathsarani</text>
+    <rect class="ln" x="540" y="166" width="120" height="4" rx="2" fill="#10B981"/>
+    <text class="t2" x="600" y="212" text-anchor="middle" font-size="25" fill="#94A3B8" letter-spacing="1.5">Associate Software Engineer</text>
+  </g>
+</svg>
