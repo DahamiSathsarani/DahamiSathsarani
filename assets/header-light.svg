@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Dahami Sathsarani, Associate Software Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF5F7"/><stop offset=".55" stop-color="#FFE9EF"/><stop offset="1" stop-color="#FFD3DE"/></linearGradient>
+    <linearGradient id="nm" gradientUnits="userSpaceOnUse" x1="300" y1="0" x2="900" y2="0" spreadMethod="reflect"><stop offset="0" stop-color="#9F1239"/><stop offset=".45" stop-color="#E11D48"/><stop offset="1" stop-color="#BE185D"/><animate attributeName="x1" values="300;900;300" dur="12s" repeatCount="indefinite"/><animate attributeName="x2" values="900;1500;900" dur="12s" repeatCount="indefinite"/></linearGradient>
+    <linearGradient id="ln"><stop offset="0" stop-color="#E11D48"/><stop offset="1" stop-color="#FDA4AF"/></linearGradient>
+    <radialGradient id="g1"><stop offset="0" stop-color="#FB7185" stop-opacity=".4"/><stop offset="1" stop-color="#E11D48" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2"><stop offset="0" stop-color="#F472B6" stop-opacity=".3"/><stop offset="1" stop-color="#F472B6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g3"><stop offset="0" stop-color="#F472B6" stop-opacity=".2"/><stop offset="1" stop-color="#FB7185" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#9F1239" stroke-opacity=".05"/></pattern>
+    <clipPath id="r"><rect width="1200" height="340" rx="20"/></clipPath>
+  </defs>
+  <style>
+    text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}.m{font-family:'Fira Code',Consolas,'DejaVu Sans Mono',monospace}
+    .a{animation:a 14s ease-in-out infinite alternate}.b{animation:b 18s ease-in-out infinite alternate}.c{animation:c 16s ease-in-out infinite alternate}
+    .w1{animation:w 12s linear infinite}.w2{animation:w 20s linear infinite reverse}.w3{animation:w 28s linear infinite}
+    .f{animation:f 6s ease-in-out infinite}.s{animation:s 4s ease-in-out infinite}
+    .t1{animation:u .9s ease-out both}.t2{animation:u .9s .25s ease-out both}.t3{animation:u .9s .45s ease-out both}.l{transform-origin:600px 0;animation:l 1s .5s ease-out both}
+    @keyframes a{to{transform:translate(120px,40px)}}@keyframes b{to{transform:translate(-140px,-30px)}}@keyframes c{to{transform:translate(90px,-40px)}}
+    @keyframes w{to{transform:translateX(-1200px)}}@keyframes f{50%{transform:translateY(-9px)}}@keyframes s{0%,100%{opacity:.12}50%{opacity:.75}}
+    @keyframes u{from{opacity:0;transform:translateY(16px)}}@keyframes l{from{transform:scaleX(0)}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <g clip-path="url(#r)">
+    <rect width="1200" height="340" fill="url(#bg)"/><rect width="1200" height="340" fill="url(#grid)"/>
+    <circle class="a" cx="230" cy="70" r="250" fill="url(#g1)"/><circle class="b" cx="990" cy="220" r="270" fill="url(#g2)"/><circle class="c" cx="640" cy="330" r="230" fill="url(#g3)"/>
+    <circle class="s" cx="330" cy="52" r="1.6" fill="#E11D48" style="animation-delay:-0.0s"/><circle class="s" cx="420" cy="262" r="1.3" fill="#E11D48" style="animation-delay:-0.7s"/><circle class="s" cx="512" cy="38" r="1.2" fill="#E11D48" style="animation-delay:-1.4s"/><circle class="s" cx="700" cy="48" r="1.6" fill="#E11D48" style="animation-delay:-2.1s"/><circle class="s" cx="815" cy="88" r="1.2" fill="#E11D48" style="animation-delay:-2.8s"/><circle class="s" cx="868" cy="34" r="1.5" fill="#E11D48" style="animation-delay:-3.5s"/><circle class="s" cx="300" cy="150" r="1.2" fill="#E11D48" style="animation-delay:-4.2s"/><circle class="s" cx="905" cy="165" r="1.4" fill="#E11D48" style="animation-delay:-4.9s"/><circle class="s" cx="40" cy="130" r="1.3" fill="#E11D48" style="animation-delay:-5.6s"/><circle class="s" cx="1165" cy="140" r="1.4" fill="#E11D48" style="animation-delay:-6.3s"/>
+    <path class="w3" fill="none" stroke="#E11D48" stroke-opacity=".35" stroke-width="1.5" d="M0 290c200-34 400 34 600 0s400-34 600 0 400 34 600 0 400-34 600 0"/>
+    <path class="w2" fill="#E11D48" fill-opacity=".10" d="M0 290c200-40 400 40 600 0s400-40 600 0 400 40 600 0 400-40 600 0v60H0z"/>
+    <path class="w1" fill="#E11D48" fill-opacity=".20" d="M0 312c150-28 450 28 600 0s450-28 600 0 450 28 600 0 450-28 600 0v40H0z"/>
+    <g transform="translate(120 78)"><g class="f" style="animation-delay:-0s"><rect x="-52" y="-19" width="104" height="38" rx="19" fill="#FFFFFF" fill-opacity=".9" stroke="#E11D48" stroke-opacity=".55"/><circle cx="-34" cy="0" r="4" fill="#E11D48"/><text x="6" y="5.5" text-anchor="middle" font-size="15" fill="#4C0519" class="m">Laravel</text></g></g><g transform="translate(92 206)"><g class="f" style="animation-delay:-1.4s"><rect x="-52" y="-19" width="104" height="38" rx="19" fill="#FFFFFF" fill-opacity=".9" stroke="#F472B6" stroke-opacity=".55"/><circle cx="-34" cy="0" r="4" fill="#F472B6"/><text x="6" y="5.5" text-anchor="middle" font-size="15" fill="#4C0519" class="m">Vue.js</text></g></g><g transform="translate(246 250)"><g class="f" style="animation-delay:-2.6s"><rect x="-52" y="-19" width="104" height="38" rx="19" fill="#FFFFFF" fill-opacity=".9" stroke="#E11D48" stroke-opacity=".55"/><circle cx="-34" cy="0" r="4" fill="#FDA4AF"/><text x="6" y="5.5" text-anchor="middle" font-size="15" fill="#4C0519" class="m">SQL</text></g></g><g transform="translate(1078 78)"><g class="f" style="animation-delay:-0.8s"><rect x="-52" y="-19" width="104" height="38" rx="19" fill="#FFFFFF" fill-opacity=".9" stroke="#F472B6" stroke-opacity=".55"/><circle cx="-34" cy="0" r="4" fill="#F472B6"/><text x="6" y="5.5" text-anchor="middle" font-size="15" fill="#4C0519" class="m">React</text></g></g><g transform="translate(1110 206)"><g class="f" style="animation-delay:-2s"><rect x="-52" y="-19" width="104" height="38" rx="19" fill="#FFFFFF" fill-opacity=".9" stroke="#E11D48" stroke-opacity=".55"/><circle cx="-34" cy="0" r="4" fill="#E11D48"/><text x="6" y="5.5" text-anchor="middle" font-size="15" fill="#4C0519" class="m">Flutter</text></g></g><g transform="translate(956 250)"><g class="f" style="animation-delay:-3.2s"><rect x="-52" y="-19" width="104" height="38" rx="19" fill="#FFFFFF" fill-opacity=".9" stroke="#E11D48" stroke-opacity=".55"/><circle cx="-34" cy="0" r="4" fill="#FDA4AF"/><text x="6" y="5.5" text-anchor="middle" font-size="15" fill="#4C0519" class="m">Next.js</text></g></g>
+    <text class="t1 m" x="600" y="92" text-anchor="middle" font-size="18" fill="#BE123C">&lt;hello, I'm&gt;</text>
+    <text class="t1" x="600" y="160" text-anchor="middle" font-size="66" font-weight="700" fill="url(#nm)">Dahami Sathsarani</text>
+    <rect class="l" x="530" y="184" width="140" height="4" rx="2" fill="url(#ln)"/>
+    <text class="t2" x="600" y="226" text-anchor="middle" font-size="25" fill="#6B1730" letter-spacing="1.2">Associate Software Engineer</text>
+    <text class="t3" x="600" y="256" text-anchor="middle" font-size="16" fill="#8A4256" letter-spacing=".6">Web  ·  Mobile  ·  Machine learning  ·  IoT</text>
+  </g>
+</svg>
