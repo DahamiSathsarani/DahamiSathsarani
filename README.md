@@ -116,7 +116,7 @@ Led by [Pulasthi Tharaka](https://github.com/PulasthiTharaka), with me as a coll
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <a href="https://github.com/PulasthiTharaka/Budget-Management-System"><img src="assets/projects/tripfund-pro.jpg" alt="TripFund Pro sample budget report" width="100%"></a>
 
 ### [TripFund Pro](https://github.com/PulasthiTharaka/Budget-Management-System)
@@ -126,7 +126,7 @@ Shared budgets for trips and events, with fair expense splitting and PDF and Exc
 `.NET 10` `Blazor` `SQL Server`
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <a href="https://florabloom-e7e78.web.app/"><img src="assets/projects/flora-bloom.jpg" alt="Flora Bloom storefront home page" width="100%"></a>
 
 ### [Flora Bloom](https://florabloom-e7e78.web.app/)
@@ -136,7 +136,9 @@ An online store for a family plant and handmade craft business. **[Visit the liv
 `React` `Vite` `Firebase`
 
 </td>
-<td width="33%" valign="top">
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://aranaproducts-7485c.web.app/"><img src="assets/projects/arana-products.jpg" alt="Arana Products storefront home page" width="100%"></a>
 
 ### [Arana Products](https://aranaproducts-7485c.web.app/)
@@ -144,6 +146,16 @@ An online store for a family plant and handmade craft business. **[Visit the liv
 An online store for Ceylon cinnamon and spices from Matara. **[Visit the live site](https://aranaproducts-7485c.web.app/)**
 
 `React` `Firebase` `Cloudinary`
+
+</td>
+<td width="50%" valign="top">
+<a href="https://tea-mate-1dac5.web.app/"><img src="assets/projects/teamate.jpg" alt="TeaMate sign-in page" width="100%"></a>
+
+### [TeaMate](https://tea-mate-1dac5.web.app/)
+
+Office tea ordering in English, Sinhala and Tamil, with a live board for tea makers. **[Visit the live site](https://tea-mate-1dac5.web.app/)**
+
+`React` `Tailwind CSS` `Firebase`
 
 </td>
 </tr>
