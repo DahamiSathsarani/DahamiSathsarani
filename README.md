@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Dahami Sathsarani, Associate Software Engineer" width="100%">
+  <img src="assets/header-rose.svg" alt="Dahami Sathsarani, Associate Software Engineer" width="100%">
 </p>
 
 <p align="center">
@@ -22,7 +22,7 @@ I'm an **Associate Software Engineer at Laugfs Holdings**, with over 2 years of 
 - 🎓 **Education:** BSc (Hons) in Computer Science, University of Sri Jayewardenepura.
 - 🌱 **Interests:** web and mobile development, machine learning and IoT.
 
-<img src="assets/divider.svg" alt="" width="100%">
+<img src="assets/divider-rose.svg" alt="" width="100%">
 
 ## Tech stack
 
@@ -35,14 +35,14 @@ I'm an **Associate Software Engineer at Laugfs Holdings**, with over 2 years of 
 <tr><td><b>Tools</b></td><td><img src="https://skillicons.dev/icons?i=git,github,docker,postman,figma&amp;theme=dark" alt="Git, GitHub, Docker, Postman, Figma"></td></tr>
 </table>
 
-<img src="assets/divider.svg" alt="" width="100%">
+<img src="assets/divider-rose.svg" alt="" width="100%">
 
 ## Featured projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/DahamiSathsarani/Feel-Alert"><img src="assets/projects/feel-alert.jpg" alt="Feel Alert app screens and bracelet" width="100%"></a>
+<a href="https://github.com/DahamiSathsarani/Feel-Alert"><img src="assets/projects/feel-alert-rose.jpg" alt="Feel Alert app screens and bracelet" width="100%"></a>
 
 ### [Feel Alert](https://github.com/DahamiSathsarani/Feel-Alert)
 
@@ -52,7 +52,7 @@ An Android app that recognises everyday sounds on the phone and sends Morse-code
 
 </td>
 <td width="50%" valign="top">
-<a href="https://dahamisathsarani.github.io/Dahami_Sathsarani/"><img src="assets/projects/portfolio.jpg" alt="Portfolio website home section" width="100%"></a>
+<a href="https://dahamisathsarani.github.io/Dahami_Sathsarani/"><img src="assets/projects/portfolio-home.jpg" alt="Portfolio website home section" width="100%"></a>
 
 ### [Portfolio website](https://github.com/DahamiSathsarani/Dahami_Sathsarani)
 
@@ -64,7 +64,7 @@ My personal site, with five colour themes and no frameworks. **[Visit the live s
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/DahamiSathsarani/Product-Management-App"><img src="assets/projects/product-management.jpg" alt="Product Management App screens" width="100%"></a>
+<a href="https://github.com/DahamiSathsarani/Product-Management-App"><img src="assets/projects/product-management-rose.jpg" alt="Product Management App screens" width="100%"></a>
 
 ### [Product Management App](https://github.com/DahamiSathsarani/Product-Management-App)
 
@@ -108,7 +108,7 @@ A digital wallet demo with top-ups, transfers and bill payments.
 </tr>
 </table>
 
-<img src="assets/divider.svg" alt="" width="100%">
+<img src="assets/divider-rose.svg" alt="" width="100%">
 
 ## GitHub activity
 
@@ -121,12 +121,12 @@ A digital wallet demo with top-ups, transfers and bill payments.
   <img src="https://streak-stats.demolab.com?user=DahamiSathsarani&amp;background=1A0B12&amp;border=4C1D2B&amp;ring=E11D48&amp;fire=F472B6&amp;currStreakNum=FCE7F3&amp;sideNums=FCE7F3&amp;currStreakLabel=FB7185&amp;sideLabels=FB7185&amp;dates=D8A7B5&amp;stroke=4C1D2B" alt="GitHub contribution streak">
 </p>
 
-<img src="assets/divider.svg" alt="" width="100%">
+<img src="assets/divider-rose.svg" alt="" width="100%">
 
 <p align="center">
   <b>Have a project in mind?</b> <a href="mailto:dahamisathsarani99@gmail.com">Send me an email</a> or see more on <a href="https://dahamisathsarani.github.io/Dahami_Sathsarani/">my portfolio</a>.
 </p>
 
 <p align="center">
-  <img src="assets/footer.svg" alt="Thanks for stopping by" width="100%">
+  <img src="assets/footer-rose.svg" alt="Thanks for stopping by" width="100%">
 </p>
