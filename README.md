@@ -153,7 +153,7 @@ An online store for Ceylon cinnamon and spices from Matara. **[Visit the live si
 
 ### [TeaMate](https://tea-mate-1dac5.web.app/)
 
-Office tea ordering in English, Sinhala and Tamil, with a live board for tea makers. **[Visit the live site](https://tea-mate-1dac5.web.app/)**
+Office tea ordering in English, Sinhala and Tamil, with a live board for tea makers. **[Visit the live site](https://tea-mate-1dac5.web.app/)** or **[see the code](https://github.com/PulasthiTharaka/TeaMate-Office-Tea-Counting-System)**
 
 `React` `Tailwind CSS` `Firebase`
 
