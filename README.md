@@ -18,8 +18,9 @@
 I'm an **Associate Software Engineer at Laugfs Holdings**, building enterprise web applications since September 2024.
 
 - 💼 **At work:** I build sales force automation features and REST APIs with Laravel, Vue.js and SQL Server, and helped start a cost control system in Next.js.
-- 🔬 **Research:** [Feel Alert](https://github.com/DahamiSathsarani/Feel-Alert), my final-year project, recognises everyday sounds and turns them into vibrations on a bracelet for deaf and hard-of-hearing people.
+- 🔬 **Research:** [Feel Alert](https://dahamisathsarani.github.io/Dahami_Sathsarani/Projects/project6.html), my final-year project, recognises everyday sounds and turns them into vibrations on a bracelet for deaf and hard-of-hearing people.
 - 🎓 **Education:** BSc (Hons) in Computer Science, University of Sri Jayewardenepura.
+- 📜 **Certifications:** Microsoft Azure Fundamentals, Foundational C# with Microsoft (freeCodeCamp), SQL Intermediate (HackerRank), and two data courses on Coursera.
 - 🌱 **Interests:** web and mobile development, machine learning and IoT.
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg"><img src="assets/divider-dark.svg" alt="" width="100%"></picture>
@@ -27,7 +28,7 @@ I'm an **Associate Software Engineer at Laugfs Holdings**, building enterprise w
 ## Tech stack
 
 <table>
-<tr><td><b>Languages</b></td><td><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=php%2Cjs%2Cts%2Cjava%2Cpy%2Cdart%2Cgo%2Cc&amp;theme=light"><img src="https://skillicons.dev/icons?i=php,js,ts,java,py,dart,go,c&amp;theme=dark" alt="PHP, JavaScript, TypeScript, Java, Python, Dart, Go, C"></picture></td></tr>
+<tr><td><b>Languages</b></td><td><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=php%2Cjs%2Cts%2Cjava%2Cpy%2Ccs%2Cdart%2Cgo%2Cc&amp;theme=light"><img src="https://skillicons.dev/icons?i=php,js,ts,java,py,cs,dart,go,c&amp;theme=dark" alt="PHP, JavaScript, TypeScript, Java, Python, C#, Dart, Go, C"></picture></td></tr>
 <tr><td><b>Backend</b></td><td><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=laravel%2Cnodejs%2Cexpress%2Cnestjs%2Cdotnet&amp;theme=light"><img src="https://skillicons.dev/icons?i=laravel,nodejs,express,nestjs,dotnet&amp;theme=dark" alt="Laravel, Node.js, Express, NestJS, .NET"></picture></td></tr>
 <tr><td><b>Frontend and mobile</b></td><td><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cvue%2Cnextjs%2Ctailwind%2Cbootstrap%2Cflutter&amp;theme=light"><img src="https://skillicons.dev/icons?i=react,vue,nextjs,tailwind,bootstrap,flutter&amp;theme=dark" alt="React, Vue.js, Next.js, Tailwind CSS, Bootstrap, Flutter"></picture></td></tr>
 <tr><td><b>Databases</b></td><td><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mysql%2Cpostgres%2Cmongodb&amp;theme=light"><img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&amp;theme=dark" alt="MySQL, PostgreSQL, MongoDB"></picture> <img src="https://img.shields.io/badge/SQL%20Server-9F1239?style=for-the-badge" alt="SQL Server"></td></tr>
@@ -42,9 +43,9 @@ I'm an **Associate Software Engineer at Laugfs Holdings**, building enterprise w
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/DahamiSathsarani/Feel-Alert"><img src="assets/projects/feel-alert-rose.jpg" alt="Feel Alert app screens and bracelet" width="100%"></a>
+<a href="https://dahamisathsarani.github.io/Dahami_Sathsarani/Projects/project6.html"><img src="assets/projects/feel-alert-rose.jpg" alt="Feel Alert app screens and bracelet" width="100%"></a>
 
-### [Feel Alert](https://github.com/DahamiSathsarani/Feel-Alert)
+### [Feel Alert](https://dahamisathsarani.github.io/Dahami_Sathsarani/Projects/project6.html)
 
 An Android app that recognises everyday sounds on the phone and sends Morse-code vibrations to an ESP32 bracelet.
 
@@ -64,21 +65,21 @@ My personal site, with five colour themes and no frameworks. **[Visit the live s
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/DahamiSathsarani/Product-Management-App"><img src="assets/projects/product-management-rose.jpg" alt="Product Management App screens" width="100%"></a>
+<a href="https://github.com/DahamiSathsarani/Gift-Card-App"><img src="assets/projects/gift-card-app.jpg" alt="Gift Card App home, merchants and card QR screens" width="100%"></a>
 
-### [Product Management App](https://github.com/DahamiSathsarani/Product-Management-App)
+### [Gift Card App](https://github.com/DahamiSathsarani/Gift-Card-App)
 
-A mobile app for managing products and categories, with saved lists you can view offline.
+Personalised digital gift cards, each with its own QR code to show in the shop.
 
-`Flutter` `Hive` `Laravel` `REST API`
+`Flutter` `NestJS` `MySQL` `React`
 
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/DahamiSathsarani/Support-Ticket-System"><img src="assets/projects/support-tickets.jpg" alt="Support Ticket System ticket list" width="100%"></a>
+<a href="https://github.com/DahamiSathsarani/Support-Ticket-System"><img src="assets/projects/support-tickets.jpg" alt="Support Ticket System dashboard" width="100%"></a>
 
 ### [Support Ticket System](https://github.com/DahamiSathsarani/Support-Ticket-System)
 
-Support tickets with separate roles for users, agents and admins.
+A help desk where people raise tickets, agents solve them and admins keep track.
 
 `Go` `PostgreSQL` `Next.js` `TypeScript`
 
@@ -86,23 +87,23 @@ Support tickets with separate roles for users, agents and admins.
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://globalbridgelabs.com"><img src="assets/projects/gbl-website.jpg" alt="Global Bridge Labs website home page" width="100%"></a>
+<a href="https://dahamisathsarani.github.io/Dahami_Sathsarani/Projects/project3.html"><img src="assets/projects/service-center.jpg" alt="Vehicle Service Center steps: check in, service, inspect and hand over" width="100%"></a>
 
-### [Global Bridge Labs website](https://github.com/DahamiSathsarani/GBL-Website-Revamp)
+### [Vehicle Service Center](https://dahamisathsarani.github.io/Dahami_Sathsarani/Projects/project3.html)
 
-A company website, built with a team. **[Visit the live site](https://globalbridgelabs.com)**
+Runs a vehicle service centre from check-in to handover. The code is private. **[Read about the project](https://dahamisathsarani.github.io/Dahami_Sathsarani/Projects/project3.html)**
 
-`React` `Tailwind CSS` `Framer Motion`
+`Laravel` `React` `MySQL` `Tailwind CSS`
 
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/DahamiSathsarani/Wallet_App"><img src="assets/projects/wallet.jpg" alt="Wallet App dashboard" width="100%"></a>
+<a href="https://github.com/DahamiSathsarani/Child-Educational-Robot"><img src="assets/projects/educational-robot.jpg" alt="Child Educational Robot steps: ask, listen, check and reply" width="100%"></a>
 
-### [Wallet App](https://github.com/DahamiSathsarani/Wallet_App)
+### [Child Educational Robot](https://github.com/DahamiSathsarani/Child-Educational-Robot)
 
-A digital wallet demo with top-ups, transfers and bill payments.
+A talking robot that teaches children letters, maths and animal sounds. Built with a team.
 
-`Laravel` `React` `Vite` `Sanctum`
+`Python` `Raspberry Pi` `Speech recognition`
 
 </td>
 </tr>
