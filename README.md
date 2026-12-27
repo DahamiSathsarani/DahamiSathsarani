@@ -176,7 +176,7 @@ Office tea and snack ordering in English, Sinhala and Tamil, with a live board f
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=DahamiSathsarani&amp;background=FFF5F7&amp;border=FBCFE0&amp;ring=E11D48&amp;fire=DB2777&amp;currStreakNum=4C0519&amp;sideNums=4C0519&amp;currStreakLabel=BE123C&amp;sideLabels=BE123C&amp;dates=8A4256&amp;stroke=FBCFE0"><img src="https://streak-stats.demolab.com?user=DahamiSathsarani&amp;background=1A0B12&amp;border=4C1D2B&amp;ring=E11D48&amp;fire=F472B6&amp;currStreakNum=FCE7F3&amp;sideNums=FCE7F3&amp;currStreakLabel=FB7185&amp;sideLabels=FB7185&amp;dates=D8A7B5&amp;stroke=4C1D2B" alt="GitHub contribution streak"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats-eight.vercel.app/?user=DahamiSathsarani&amp;background=FFF5F7&amp;border=FBCFE0&amp;ring=E11D48&amp;fire=DB2777&amp;currStreakNum=4C0519&amp;sideNums=4C0519&amp;currStreakLabel=BE123C&amp;sideLabels=BE123C&amp;dates=8A4256&amp;stroke=FBCFE0"><img src="https://github-readme-streak-stats-eight.vercel.app/?user=DahamiSathsarani&amp;background=1A0B12&amp;border=4C1D2B&amp;ring=E11D48&amp;fire=F472B6&amp;currStreakNum=FCE7F3&amp;sideNums=FCE7F3&amp;currStreakLabel=FB7185&amp;sideLabels=FB7185&amp;dates=D8A7B5&amp;stroke=4C1D2B" alt="GitHub contribution streak"></picture>
 </p>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg"><img src="assets/divider-dark.svg" alt="" width="100%"></picture>
