@@ -15,12 +15,13 @@
 
 ## About me
 
-I'm an **Associate Software Engineer at Laugfs Holdings**, building enterprise web applications since September 2024.
+I'm an **Associate Software Engineer at Laugfs Holdings** with over 2 years of experience building enterprise web applications.
 
-- 💼 **At work:** I build sales force automation features and REST APIs with Laravel, Vue.js and SQL Server, and helped start a cost control system in Next.js.
+- 💼 **At work:** I build [sales force automation](https://dahamisathsarani.github.io/Dahami_Sathsarani/Projects/project1.html) features and REST APIs with Laravel, Vue.js and SQL Server, and helped build a cost control system in Next.js from the start.
+- 🧭 **Before that:** Associate Software Engineer at Sri Lions Software Solutions (2025 to 2026) and Software Engineer Trainee at Enigma Solutions (2024 to 2025).
 - 🔬 **Research:** [Feel Alert](https://dahamisathsarani.github.io/Dahami_Sathsarani/Projects/project6.html), my final-year project, recognises everyday sounds and turns them into vibrations on a bracelet for deaf and hard-of-hearing people.
 - 🎓 **Education:** BSc (Hons) in Computer Science, University of Sri Jayewardenepura.
-- 📜 **Certifications:** Microsoft Azure Fundamentals, Foundational C# with Microsoft (freeCodeCamp), SQL Intermediate (HackerRank), and two data courses on Coursera.
+- 📜 **Certifications:** Microsoft Azure Fundamentals, Foundational C# with Microsoft (freeCodeCamp), SQL Intermediate (HackerRank), Database and SQL for Data Science (Coursera), and Exploratory Data Analysis for Machine Learning (IBM, with honours).
 - 🌱 **Interests:** web and mobile development, machine learning and IoT.
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg"><img src="assets/divider-dark.svg" alt="" width="100%"></picture>
@@ -28,12 +29,13 @@ I'm an **Associate Software Engineer at Laugfs Holdings**, building enterprise w
 ## Tech stack
 
 <table>
-<tr><td><b>Languages</b></td><td><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=php%2Cjs%2Cts%2Cjava%2Cpy%2Ccs%2Cdart%2Cgo%2Cc&amp;theme=light"><img src="https://skillicons.dev/icons?i=php,js,ts,java,py,cs,dart,go,c&amp;theme=dark" alt="PHP, JavaScript, TypeScript, Java, Python, C#, Dart, Go, C"></picture></td></tr>
-<tr><td><b>Backend</b></td><td><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=laravel%2Cnodejs%2Cexpress%2Cnestjs%2Cdotnet&amp;theme=light"><img src="https://skillicons.dev/icons?i=laravel,nodejs,express,nestjs,dotnet&amp;theme=dark" alt="Laravel, Node.js, Express, NestJS, .NET"></picture></td></tr>
+<tr><td><b>Languages</b></td><td><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=php%2Cjs%2Cts%2Cjava%2Cpy%2Ccs%2Cdart%2Cgo&amp;theme=light"><img src="https://skillicons.dev/icons?i=php,js,ts,java,py,cs,dart,go&amp;theme=dark" alt="PHP, JavaScript, TypeScript, Java, Python, C#, Dart, Go"></picture></td></tr>
+<tr><td><b>Backend</b></td><td><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=laravel%2Cnodejs%2Cexpress%2Cnestjs%2Cdotnet&amp;theme=light"><img src="https://skillicons.dev/icons?i=laravel,nodejs,express,nestjs,dotnet&amp;theme=dark" alt="Laravel, Node.js, Express, NestJS, .NET"></picture><br><sub>.NET 10, ASP.NET Core MVC, Blazor and Entity Framework Core</sub></td></tr>
 <tr><td><b>Frontend and mobile</b></td><td><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cvue%2Cnextjs%2Ctailwind%2Cbootstrap%2Cflutter&amp;theme=light"><img src="https://skillicons.dev/icons?i=react,vue,nextjs,tailwind,bootstrap,flutter&amp;theme=dark" alt="React, Vue.js, Next.js, Tailwind CSS, Bootstrap, Flutter"></picture></td></tr>
 <tr><td><b>Databases</b></td><td><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mysql%2Cpostgres%2Cmongodb&amp;theme=light"><img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&amp;theme=dark" alt="MySQL, PostgreSQL, MongoDB"></picture> <img src="https://img.shields.io/badge/SQL%20Server-9F1239?style=for-the-badge" alt="SQL Server"></td></tr>
 <tr><td><b>Research</b></td><td><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=tensorflow%2Carduino%2Candroidstudio&amp;theme=light"><img src="https://skillicons.dev/icons?i=tensorflow,arduino,androidstudio&amp;theme=dark" alt="TensorFlow, Arduino, Android Studio"></picture></td></tr>
 <tr><td><b>Tools</b></td><td><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Cdocker%2Cpostman%2Cfigma&amp;theme=light"><img src="https://skillicons.dev/icons?i=git,github,docker,postman,figma&amp;theme=dark" alt="Git, GitHub, Docker, Postman, Figma"></picture></td></tr>
+<tr><td><b>Ways of working</b></td><td>REST APIs, microservices, MVC, OOP, Agile, Git Flow and CI/CD</td></tr>
 </table>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg"><img src="assets/divider-dark.svg" alt="" width="100%"></picture>
@@ -47,19 +49,19 @@ I'm an **Associate Software Engineer at Laugfs Holdings**, building enterprise w
 
 ### [Feel Alert](https://dahamisathsarani.github.io/Dahami_Sathsarani/Projects/project6.html)
 
-An Android app that recognises everyday sounds on the phone and sends Morse-code vibrations to an ESP32 bracelet.
+An Android app that recognises everyday sounds and sends Morse-code vibrations to a bracelet, from research that trained MobileNetV2 on 50 sound types.
 
-`Java` `TensorFlow Lite` `Bluetooth` `ESP32`
+`Android` `MobileNetV2` `TensorFlow Lite` `ESP32` `Arduino` `Python`
 
 </td>
 <td width="50%" valign="top">
-<a href="https://dahamisathsarani.github.io/Dahami_Sathsarani/"><img src="assets/projects/portfolio-home.jpg" alt="Portfolio website home section" width="100%"></a>
+<a href="https://dahamisathsarani.github.io/Dahami_Sathsarani/"><img src="assets/projects/portfolio-hero.jpg" alt="Portfolio website home section" width="100%"></a>
 
 ### [Portfolio website](https://github.com/DahamiSathsarani/Dahami_Sathsarani)
 
-My personal site, with five colour themes and no frameworks. **[Visit the live site](https://dahamisathsarani.github.io/Dahami_Sathsarani/)**
+My personal site, with five colour themes, a live list of my GitHub repos and no frameworks. **[Visit the live site](https://dahamisathsarani.github.io/Dahami_Sathsarani/)**
 
-`HTML` `CSS` `JavaScript` `GitHub Actions`
+`HTML5` `CSS3` `JavaScript` `GitHub API`
 
 </td>
 </tr>
@@ -69,9 +71,9 @@ My personal site, with five colour themes and no frameworks. **[Visit the live s
 
 ### [Gift Card App](https://github.com/DahamiSathsarani/Gift-Card-App)
 
-Personalised digital gift cards, each with its own QR code to show in the shop.
+Merchants offer gift cards and people send personalised ones, each with its own QR code to show in the shop.
 
-`Flutter` `NestJS` `MySQL` `React`
+`Flutter` `Dart` `NestJS` `MySQL` `React`
 
 </td>
 <td width="50%" valign="top">
@@ -91,9 +93,9 @@ A help desk where people raise tickets, agents solve them and admins keep track.
 
 ### [Vehicle Service Center](https://dahamisathsarani.github.io/Dahami_Sathsarani/Projects/project3.html)
 
-Runs a vehicle service centre from check-in to handover. The code is private. **[Read about the project](https://dahamisathsarani.github.io/Dahami_Sathsarani/Projects/project3.html)**
+Handles job tracking, inventory, bay assignments and admin tasks for a vehicle service centre. The code is private. **[Read about the project](https://dahamisathsarani.github.io/Dahami_Sathsarani/Projects/project3.html)**
 
-`Laravel` `React` `MySQL` `Tailwind CSS`
+`Laravel` `PHP` `React` `MySQL`
 
 </td>
 <td width="50%" valign="top">
@@ -109,6 +111,8 @@ A talking robot that teaches children letters, maths and animal sounds. Built wi
 </tr>
 </table>
 
+**More on my portfolio:** [Sales Force Automation System](https://dahamisathsarani.github.io/Dahami_Sathsarani/Projects/project1.html) (Laravel, Vue.js, SQL Server), [Symphonys Bakery](https://dahamisathsarani.github.io/Dahami_Sathsarani/Projects/project5.html) (Figma, React, Tailwind CSS) and [Grand Elite Gem Sales System](https://dahamisathsarani.github.io/Dahami_Sathsarani/Projects/project12.html) (PHP).
+
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg"><img src="assets/divider-dark.svg" alt="" width="100%"></picture>
 
 ## Collaborative and live projects
@@ -122,9 +126,9 @@ Led by [Pulasthi Tharaka](https://github.com/PulasthiTharaka), with me as a coll
 
 ### [TripFund Pro](https://github.com/PulasthiTharaka/Budget-Management-System)
 
-Shared budgets for trips and events, with fair expense splitting and PDF and Excel reports.
+Group travel expenses in multiple currencies, with five ways to split a bill, budgets, and PDF and Excel reports.
 
-`.NET 10` `Blazor` `SQL Server`
+`C#` `.NET 10` `Blazor` `EF Core` `SQL Server`
 
 </td>
 <td width="50%" valign="top">
@@ -132,9 +136,9 @@ Shared budgets for trips and events, with fair expense splitting and PDF and Exc
 
 ### [Flora Bloom](https://florabloom-e7e78.web.app/)
 
-An online store for a family plant and handmade craft business. **[Visit the live site](https://florabloom-e7e78.web.app/)**
+An online store and admin portal for a family business selling Anthurium plants and handmade accessories. **[Visit the live site](https://florabloom-e7e78.web.app/)**
 
-`React` `Vite` `Firebase`
+`React` `Vite` `Tailwind CSS` `Firebase` `Cloudinary`
 
 </td>
 </tr>
@@ -144,7 +148,7 @@ An online store for a family plant and handmade craft business. **[Visit the liv
 
 ### [Arana Products](https://aranaproducts-7485c.web.app/)
 
-An online store for Ceylon cinnamon and spices from Matara. **[Visit the live site](https://aranaproducts-7485c.web.app/)**
+An online store and admin portal for Ceylon cinnamon and spices from Matara. **[Visit the live site](https://aranaproducts-7485c.web.app/)**
 
 `React` `Firebase` `Cloudinary`
 
@@ -154,9 +158,9 @@ An online store for Ceylon cinnamon and spices from Matara. **[Visit the live si
 
 ### [TeaMate](https://tea-mate-1dac5.web.app/)
 
-Office tea ordering in English, Sinhala and Tamil, with a live board for tea makers. **[Visit the live site](https://tea-mate-1dac5.web.app/)** or **[see the code](https://github.com/PulasthiTharaka/TeaMate-Office-Tea-Counting-System)**
+Office tea and snack ordering in English, Sinhala and Tamil, with a live board for tea makers. **[Visit the live site](https://tea-mate-1dac5.web.app/)** or **[see the code](https://github.com/PulasthiTharaka/TeaMate-Office-Tea-Counting-System)**
 
-`React` `Tailwind CSS` `Firebase`
+`React` `Vite` `Tailwind CSS` `Firebase`
 
 </td>
 </tr>
@@ -178,7 +182,7 @@ Office tea ordering in English, Sinhala and Tamil, with a live board for tea mak
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg"><img src="assets/divider-dark.svg" alt="" width="100%"></picture>
 
 <p align="center">
-  <b>Have a project in mind?</b> Email <a href="mailto:dahamisathsarani99@gmail.com">dahamisathsarani99@gmail.com</a> or see more on <a href="https://dahamisathsarani.github.io/Dahami_Sathsarani/">my portfolio</a>.
+  <b>Have a project in mind?</b> I'm open to freelance work. Email <a href="mailto:dahamisathsarani99@gmail.com">dahamisathsarani99@gmail.com</a> or see more on <a href="https://dahamisathsarani.github.io/Dahami_Sathsarani/">my portfolio</a>.
 </p>
 
 <p align="center">
