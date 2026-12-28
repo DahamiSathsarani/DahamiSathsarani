@@ -89,17 +89,19 @@ A help desk where people raise tickets, agents solve them and admins keep track.
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://dahamisathsarani.github.io/Dahami_Sathsarani/Projects/project3.html"><img src="assets/projects/service-center.jpg" alt="Vehicle Service Center steps: check in, service, inspect and hand over" width="100%"></a>
+<a href="https://dahamisathsarani.github.io/Dahami_Sathsarani/Projects/project3.html"><img src="assets/projects/vehicle-service-center.jpg" alt="Vehicle Service Center admin dashboard and live bay display" width="100%"></a>
 
 ### [Vehicle Service Center](https://dahamisathsarani.github.io/Dahami_Sathsarani/Projects/project3.html)
 
-Handles job tracking, inventory, bay assignments and admin tasks for a vehicle service centre. The code is private. **[Read about the project](https://dahamisathsarani.github.io/Dahami_Sathsarani/Projects/project3.html)**
+Handles job tracking, inventory, bay assignments and admin tasks for a vehicle service centre.
+
+📄 **[Case study](https://dahamisathsarani.github.io/Dahami_Sathsarani/Projects/project3.html)** on my portfolio, as the code is private.
 
 `Laravel` `PHP` `React` `MySQL`
 
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/DahamiSathsarani/Child-Educational-Robot"><img src="assets/projects/educational-robot.jpg" alt="Child Educational Robot steps: ask, listen, check and reply" width="100%"></a>
+<a href="https://github.com/DahamiSathsarani/Child-Educational-Robot"><img src="assets/projects/child-educational-robot.jpg" alt="Illustration of the robot playing the letters game with a child" width="100%"></a>
 
 ### [Child Educational Robot](https://github.com/DahamiSathsarani/Child-Educational-Robot)
 
